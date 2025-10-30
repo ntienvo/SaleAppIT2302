@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Iphone 16 promax",
+    "price": 29000000,
+    "image": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.thegioididong.com%2Fdtdd%2Fiphone-16-pro-max&psig=AOvVaw2lA0rxYnX8WKMYz0IK--8r&ust=1761924394464000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCKiQroCezJADFQAAAAAdAAAAABAE",
+    "cate_id": 2
+  },
+  {
+    "id": 2,
+    "name": "Iphone 15 promax",
+    "price": 29000000,
+    "image": "",
+    "cate_id": 2
+  },
+  {
+    "id": 3,
+    "name": "Galaxy Note",
+    "price": 29000000,
+    "image": "",
+    "cate_id": 2
+  },
+  {
+    "id": 4,
+    "name": "Iphone 13",
+    "price": 29000000,
+    "image": "",
+    "cate_id": 2
+  },
+  {
+    "id": 5,
+    "name": "Oppo A31",
+    "price": 29000000,
+    "image": "",
+    "cate_id": 2
+  },
+  {
+    "id": 6,
+    "name": "Iphone 17",
+    "price": 29000000,
+    "image": "",
+    "cate_id": 2
+  }
+]
